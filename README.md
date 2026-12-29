@@ -1,5 +1,7 @@
 # Klik včas
 
+**Česky** | [English](README.en.md)
+
 Plánovač kliknutí myší pro Windows. Vybereš místo na obrazovce, čas a dny a aplikace tam ve správnou chvíli klikne.
 
 ![Kalendář s naplánovanými kliky](docs/kalendar.png)
