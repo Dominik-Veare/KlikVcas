@@ -1,0 +1,8 @@
+# Sestavené soubory
+*.exe
+*.dll
+*.pdb
+
+# Dočasné soubory a zálohy
+*.tmp
+*.bak
