@@ -58,3 +58,7 @@ Nastavení, plány a historie jsou ve složce `%AppData%\KlikVcas`. Aplikace nic
 ## Zdrojový kód
 
 Celá aplikace je v jednom souboru `KlikVcas.cs` (C# 5, Windows Forms) a nepoužívá žádné knihovny navíc. Seznam změn je v [CHANGELOG.md](CHANGELOG.md).
+
+## Licence
+
+[MIT](LICENSE)
